@@ -58,8 +58,11 @@ The whole system connects three pipelines: 3D rendering, live pricing, and AR ov
 
 <img width="1835" height="856" alt="image5" src="https://github.com/user-attachments/assets/d5548494-dbb1-4369-84be-91b81e1ecb54" />
 
+<img width="1835" height="856" alt="image5" src="https://github.com/user-attachments/assets/3be3dd41-2908-4d4f-9975-06aee2cba643" />
+
+
 </details>
-----------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
 
 **Process diagram:**
 
